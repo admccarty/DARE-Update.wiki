@@ -6,7 +6,7 @@ The JSON schema profile is comprised of three main preference dictionaries; the 
 
 <img width="307" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/a05efd89-beef-464a-80ab-a2e3b41e552f"><br>
 
-The scheduled and forced update options have identical preference keys that serve the same purpose for the scheduled and forced update mechanisms respectively, although the forced update options dictionary contains fewer preferences. This is partly because deferrals and grace periods for forced updates are configured on a per-app basis when you [mark apps for forced updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates#marking-apps-for-forced-updates), and partly because there is slightly less functionality required in the forced update feature.
+The scheduled and forced update options have identical preference keys that serve the same purpose for the scheduled and forced update mechanisms respectively, although the forced update options require fewer preferences. This is partly because deferrals and grace periods for forced updates are configured on a per-app basis when you [mark apps for forced updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates#marking-apps-for-forced-updates), and partly because there is slightly less functionality required in the forced update feature.
 
 # JSON Preference Key Guide
 
