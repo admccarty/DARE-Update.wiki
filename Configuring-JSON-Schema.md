@@ -14,27 +14,35 @@ Note: Throughout the JSON schema profile preferences, some preferences are confi
 
 ![image](https://user-images.githubusercontent.com/67438911/213165956-4efdada6-8afd-4e1c-b8e4-a50f382f0832.png)
 
-## General Options - Allow Hourly Update Attempts
+## Allow Hourly Update Attempts
 
-By default, DARE Update attempts to install updates silently for Apps that are not in use once every hour. To disable these background update attempts, uncheck this option (not recommended). If you wish to disable all updates, this is the first of two settings that need to be unchecked.
+**Preference Dictionary:** General Options
+
+**Description:** By default, DARE Update attempts to install updates silently for Apps that are not in use once every hour. To disable these background update attempts, uncheck this option (not recommended). If you wish to disable all updates, this is the first of two settings that need to be unchecked.
 
 <img width="602" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/837c13ee-e60d-4c3b-a72e-196dd710a4e7">
 
-## General Options - Allow Recurring Update Prompts
+## Allow Recurring Update Prompts
 
-By default, DARE Update prompts users to quit Apps that need to update on a regular recurring interval which can be configured in the Scheduled Update Options. If you wish to disable the recurring scheduled update prompts and only attempt to install updates silently when Apps are not in use, uncheck this option. If you wish to disable all updates, this is the second of two settings that need to be unchecked.
+**Preference Dictionary:** General Options
+
+**Description:** By default, DARE Update prompts users to quit Apps that need to update on a regular recurring interval which can be configured in the Scheduled Update Options. If you wish to disable the recurring scheduled update prompts and only attempt to install updates silently when Apps are not in use, uncheck this option. If you wish to disable all updates, this is the second of two settings that need to be unchecked.
 
 <img width="594" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/f0cedad7-c824-4254-94e1-556703d3c667">
 
-## General Options - Automatic Self Updates
+## Automatic Self Updates
 
-By default, DARE Update will update itself when new major and point releases are available. If you wish to disable this and either stay on a specific DARE Update version, or push out updates for DARE Update manually, uncheck this option.
+**Preference Dictionary:** General Options
+
+**Description:** By default, DARE Update will update itself when new major and point releases are available. If you wish to disable this and either stay on a specific DARE Update version, or push out updates for DARE Update manually, uncheck this option.
 
 <img width="590" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/1a40b2bf-9b01-40b2-b438-1c1a1d9cabab">
 
 ## General Options - Allowed Installs
 
-By default, all Apps within the DARE Update App catalog are available for installs. If you prefer to limit which Apps can be installed by DARE Update, specify the Apps you wish to allow in this array. You can specify as many unique identifiers as you wish, using the App Catalog unique identifiers for each App. Note: If you specify an App in this list which is also in the Excluded App Installs list, the exclusion will override this setting
+**Preference Dictionary:** General Options
+
+**Description:** By default, all Apps within the DARE Update App catalog are available for installs. If you prefer to limit which Apps can be installed by DARE Update, specify the Apps you wish to allow in this array. You can specify as many unique identifiers as you wish, using the App Catalog unique identifiers for each App. Note: If you specify an App in this list which is also in the Excluded App Installs list, the exclusion will override this setting
 
 In the below example, only Zoom, Google Chrome and Microsoft Excel are allowed installs and any other App installs will not be allowed via DARE Update.
 
@@ -42,7 +50,9 @@ In the below example, only Zoom, Google Chrome and Microsoft Excel are allowed i
 
 ## General Options - Excluded Installs
 
-By default, all Apps within the DARE Update App catalog are available for installs. If you wish to allow installs for all Apps in the catalog with the exception of only a few Apps, specify the Apps you wish to exclude in this array. You can specify as many unique App identifiers as you wish, using the App Catalog unique identifiers for each App. Note: If you specify an exclusion App which is also in the Allowed App Installs list, only the exclusion will be respected
+**Preference Dictionary:** General Options
+
+**Description:** By default, all Apps within the DARE Update App catalog are available for installs. If you wish to allow installs for all Apps in the catalog with the exception of only a few Apps, specify the Apps you wish to exclude in this array. You can specify as many unique App identifiers as you wish, using the App Catalog unique identifiers for each App. Note: If you specify an exclusion App which is also in the Allowed App Installs list, only the exclusion will be respected
 
 In the below example, all Apps in the catalog can be installed by DARE Update with the exception of WhatsApp and Facebook Messenger.
 
@@ -50,7 +60,9 @@ In the below example, all Apps in the catalog can be installed by DARE Update wi
 
 ## General Options - Allowed Updates
 
-By default, all Apps within the DARE Update App catalog will be updated if installed. If you prefer to limit which Apps can be updated by DARE Update, specify the Apps you wish to allow in this array. You can specify as many unique identifiers as you wish, using the App Catalog unique identifiers for each App. Note: If you specify an App in this list which is also in the Excluded App Updates list, the exclusion will override this setting
+**Preference Dictionary:** General Options
+
+**Description:** By default, all Apps within the DARE Update App catalog will be updated if installed. If you prefer to limit which Apps can be updated by DARE Update, specify the Apps you wish to allow in this array. You can specify as many unique identifiers as you wish, using the App Catalog unique identifiers for each App. Note: If you specify an App in this list which is also in the Excluded App Updates list, the exclusion will override this setting
 
 In the below example, DARE Update will only update Zoom, Google Chrome and Microsoft Excel and all other Apps will be ignored.
 
@@ -58,17 +70,19 @@ In the below example, DARE Update will only update Zoom, Google Chrome and Micro
 
 ## General Options - Excluded Updates
 
-By default, all Apps within the DARE Update App catalog will be updated if installed. If you wish to allow updates for all Apps in the catalog with the exception of only a few Apps, specify the Apps you wish to allow in this array. You can specify as many unique App identifiers as you wish, using the App Catalog unique identifiers for each App. Note: If you specify an exclusion App below which is also in the Allowed App Updates list, only the exclusion will be respected
+**Preference Dictionary:** General Options
+
+**Description:** By default, all Apps within the DARE Update App catalog will be updated if installed. If you wish to allow updates for all Apps in the catalog with the exception of only a few Apps, specify the Apps you wish to allow in this array. You can specify as many unique App identifiers as you wish, using the App Catalog unique identifiers for each App. Note: If you specify an exclusion App below which is also in the Allowed App Updates list, only the exclusion will be respected
 
 In the below example, all Apps within the App catalog will be updated by DARE Update if installed, with the exception of Jamf Connect and Cato Client.
 
 <img width="337" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/6ec8ad78-523c-4fa9-822d-6fa01293d9a8">
 
-## Scheduled Update Options - Run Frequency Options
+## Run Frequency Options
 
-_Note: This preference dictionary is unique to the Scheduled Update Options dictionary._
+**Preference Dictionary:** Scheduled Update Options
 
-Although the scheduled cached update check is run on a frequent basis every day, the preferences in the Run Frequency Options dictionary ensure that users are only prompted to install updates on a specified frequency, e.g., once every week.
+**Description:** Although the scheduled cached update check is run on a frequent basis every day, the preferences in the Run Frequency Options dictionary ensure that users are only prompted to install updates on a specified frequency, e.g., once every week.
 
 First, use the **Run Frequency Option** dropdown to define a method of frequently prompting users to update. 
 
@@ -107,9 +121,11 @@ When selecting Recurring Prompt Mode, the **Recurring Prompt Mode Deferral Windo
 
 Note: If DARE Update finds no preferences configuration profile, the default behaviour is to prompt users to update **once every week** with **single prompt mode** enabled. 
 
-## Scheduled & Forced Update Options - Run Limitation Options
+## Run Limitation Options
 
-You can use the Run Limitation Options dictionary to apply exclusions to the frequency options you previously configured for Scheduled Updates. The same options are also available in the Forced Updates dictionary to allow you to limit when DARE Update is permitted to prompt users to update any Apps that have been marked for forced updates. 
+**Preference Dictionary:** Scheduled Update Options & Forced Update Options
+
+**Description:** You can use the Run Limitation Options dictionary to apply exclusions to the frequency options you previously configured for Scheduled Updates. The same options are also available in the Forced Updates dictionary to allow you to limit when DARE Update is permitted to prompt users to update any Apps that have been marked for forced updates. 
 
 A checkbox is available and by default ticked for each day of the week. If there is a particular day of the week you want to ensure update prompts are never displayed to the user, simply uncheck the box next to the day. This is useful when using the **Specify Patch Frequency** option, or when specifying a patch day with the **Missed Update Prompts** option checked.
 
@@ -130,9 +146,11 @@ If you want to define an exclusion time window, e.g., do not prompt between 2pm 
 
 ## Deferral Options
 
-_Note: This preference dictionary is unique to the Scheduled Update Options dictionary. Deferral options for Forced Updates are configured when [marking Apps for forced updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates#marking-apps-for-forced-updates)._
+**Preference Dictionary:** Scheduled Update Options
 
-Use this preference dictionary to configure your desired deferral behaviour.
+**Description:** Use this preference dictionary to configure your desired deferral behaviour.
+
+_Note: This preference is unique to the Scheduled Update Options dictionary. Deferral options for Forced Updates are configured when [marking Apps for forced updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates#marking-apps-for-forced-updates)._
 
 * **Select a Deferral Option**<br>
 ![image](https://user-images.githubusercontent.com/67438911/213185384-6ddf1631-ffc9-4ae5-8121-f361e08421c2.png)
@@ -149,15 +167,19 @@ Use this preference dictionary to configure your desired deferral behaviour.
 
 ## Grace Period in Minutes
 
-_Note: This preference is unique to the Scheduled Update Options dictionary. The grace period for Forced Updates is configured when [marking Apps for forced updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates#marking-apps-for-forced-updates)._
+**Preference Dictionary:** Scheduled Update Options
 
-This is the amount of time in minutes a user is given to save work before updates install automatically when deferrals are either not available or not configured. By default this value is 15 minutes, therefore you only need to configure this preference if you wish to decrease or increase the default grace period.
+**Description:** This is the amount of time in minutes a user is given to save work before updates install automatically when deferrals are either not available or not configured. By default this value is 15 minutes, therefore you only need to configure this preference if you wish to decrease or increase the default grace period.
 
 ![image](https://user-images.githubusercontent.com/67438911/213219321-f2e0e8a2-f36f-4b95-b329-1825ed6b0042.png)
 
+_Note: This preference is unique to the Scheduled Update Options dictionary. The grace period for Forced Updates is configured when [marking Apps for forced updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates#marking-apps-for-forced-updates)._
+
 ## Custom Icon
 
-By default, the icon displayed on the left hand side of the update prompts is your Jamf Self Service icon. 
+**Preference Dictionary:** Scheduled Update Options & Forced Update Options
+
+**Description:** By default, the icon displayed on the left hand side of the update prompts is your Jamf Self Service icon for scheduled updates, and the App icon for forced updates.
 
 ![image](https://user-images.githubusercontent.com/67438911/213224264-11224012-31fa-4922-9dd3-5052d8af3ba6.png)
 
@@ -167,7 +189,9 @@ If you wish to change this to a different image, specify the path of an image to
 
 ## Initial Prompt Icon Overlay
 
-Configuring this option allows you to overlay a second icon on the bottom right corner of the main icon. By default no icon overlay is configured, but you can specify a valid .png, .jpg or .icns file here to add one. To use the Jamf Self Service icon as the overlayed icon, type in **selfService**
+**Preference Dictionary:** Scheduled Update Options & Forced Update Options
+
+**Description:** Configuring this option allows you to overlay a second icon on the bottom right corner of the main icon. By default no icon overlay is configured, but you can specify a valid .png, .jpg or .icns file here to add one. To use the Jamf Self Service icon as the overlayed icon, type in **selfService**
 
 The below example demonstrates this feature using an alert icon:
 
@@ -177,7 +201,9 @@ The below example demonstrates this feature using an alert icon:
 
 ## Custom Prompt Sizes
 
-The following prompt sizes can be customised via unique preference keys:
+**Preference Dictionary:** Scheduled Update Options & Forced Update Options
+
+**Description:** The following prompt sizes can be customised via unique preference keys:
 * **Custom Initial Prompt Size** - The prompt shown when deferrals are available (Available in the Scheduled and Forced Updates dictionaries)
 * **Custom Grace Period Prompt Size** - The prompt shown when deferrals are not available or not configured (Available in the Scheduled and Forced Updates dictionaries)
 *  **Custom Self Service Prompt Size** - The prompt shown when a user initiated the Self Service Application Updates policy (Available in the Scheduled Update Options dictionary)
@@ -193,23 +219,29 @@ To remediate this, use the custom prompt size preferences listed above to adjust
 
 ## Custom Single App Title
 
-_Note: In the Forced Update Options dictionary, this preference is labelled **Custom Title**. This is because forced updates are always performed on a per-App basis, so all forced update prompts relate to a single App._
+**Preference Dictionary:** Scheduled Update Options & Forced Update Options
 
-Use this to customise the default title shown on any update prompt when there is 1 pending App update. You can define the name of the App using the **appName** variable.
+**Description:** Use this preference to customise the default title shown on any update prompt when there is 1 pending App update. You can define the name of the App using the **appName** variable.
 
 ![image](https://user-images.githubusercontent.com/67438911/213235359-0ff42fac-81a5-43c9-a1ba-06efeb816695.png)
 
+_Note: In the Forced Update Options dictionary, this preference is labelled **Custom Title**. This is because forced updates are always performed on a per-App basis, so all forced update prompts relate to a single App._
+
 ## Custom Multiple Apps Title
 
-_Note: This preference is only present in the Scheduled Update Options dictionary. This is because forced updates are always performed on a per-App basis, so all forced update prompts relate to a single App._
+**Preference Dictionary:** Scheduled Update Options
 
-Use this to customise the default title shown on any update prompt when more than one App updates are pending.
+**Description:** Use this preference to customise the default title shown on any update prompt when more than one App updates are pending.
 
 ![image](https://user-images.githubusercontent.com/67438911/213237216-9272e072-89a4-4242-8652-73b5558257b1.png)
 
+_Note: This preference is only present in the Scheduled Update Options dictionary. This is because forced updates are always performed on a per-App basis, therefore all forced update prompts relate to a single App._
+
 ## Custom Prompt Messages
 
-If you choose to customise the default text displayed on the update prompts, there are a number of different prompts which relate to different scenarios that need to be modified. 
+**Preference Dictionary:** Scheduled Update Options & Forced Update Options
+
+**Description:** If you choose to customise the default text displayed on the update prompts, there are a number of different prompts which relate to different scenarios that need to be modified. 
 
 The scenarios that require unique prompts are:
 
@@ -255,33 +287,41 @@ _Note: When configuring custom forced update messages, the single and multiple A
 
 ## Custom Defer Button
 
-Use this preference to change the label on the button used to defer updates
+**Preference Dictionary:** Scheduled Update Options & Forced Update Options
+
+**Description:** Use this preference to change the label on the button used to defer updates
 
 ![image](https://user-images.githubusercontent.com/67438911/213246343-19d930c5-f2cb-46a2-87b9-886136b6f004.png)
 
 ## Custom Self Service Skip Button
 
-Use this preference to change the label on the button used to skip updates if a user decides to back out of the update after initiating the Self Service Application Updates policy
+**Preference Dictionary:** Scheduled Update Options
+
+**Description:** Use this preference to change the label on the button used to skip updates if a user decides to back out of the update after initiating the Self Service Application Updates policy
 
 ![image](https://user-images.githubusercontent.com/67438911/220188363-c8cc5592-15c4-468a-88f3-f238641b182e.png)
 
 ## Custom Update Button
 
-Use this preference to change the label on the button used to run updates
+**Preference Dictionary:** Scheduled Update Options & Forced Update Options
+
+**Description:** Use this preference to change the label on the button used to run updates
 
 ![image](https://user-images.githubusercontent.com/67438911/213246550-b6d8dcc0-0361-46be-999b-5c3400523830.png)
 
 ## Custom Log Out Button
 
-Use this preference to change the label on the button used to initialise a Log Out when Apps require a Log Out to update
+**Preference Dictionary:** Scheduled Update Options & Forced Update Options
+
+**Description:** Use this preference to change the label on the button used to initialise a Log Out when Apps require a Log Out to update
 
 ![image](https://user-images.githubusercontent.com/67438911/213247064-d8364d21-7499-49bf-87b2-9126e9475e7c.png)
 
 ## App List Type
 
-_Note: This preference is only available in the Scheduled Updates array. This is because Forced Updates are performed on a per-App basis and therefore do not contain App lists_
+**Preference Dictionary:** Scheduled Update Options
 
-This preference determines how to list Apps that have pending updates on the update prompts displayed to the user. 
+**Description:** This preference determines how to list Apps that have pending updates on the update prompts displayed to the user. 
 
 ![image](https://user-images.githubusercontent.com/67438911/213251717-0921c93e-4fc4-415b-9cb1-905258e9ae3c.png)
 
@@ -289,9 +329,13 @@ This preference determines how to list Apps that have pending updates on the upd
 
 * **Horizontal List**: Select this option if you prefer to display Apps in a basic comma separated list:<br><br><img width="537" alt="image" src="https://user-images.githubusercontent.com/67438911/213253043-c6bfcaf2-037f-4abe-9d05-8505bc775ad1.png">
 
+_Note: This preference is only available in the Scheduled Updates array. This is because Forced Updates are performed on a per-App basis and therefore do not contain App lists_
+
 ## Prompt Refresh Interval
 
-This is the length of time in seconds that the update prompts pull focus. Without the prompts regularly pulling focus, it is easy for the user to swipe away and ignore the update prompt without choosing to either defer or update.
+**Preference Dictionary:** Scheduled Update Options & Forced Update Options
+
+**Description:** This is the length of time in seconds that the update prompts pull focus. Without the prompts regularly pulling focus, it is easy for the user to swipe away and ignore the update prompt without choosing to either defer or update.
 
 The default value is 20 seconds. If you find this too aggressive, you can change the value to suit your needs. The minimum allowed value is 10 seconds.
 
@@ -299,7 +343,9 @@ The default value is 20 seconds. If you find this too aggressive, you can change
 
 ## Do Not Disturb Applications
 
-Use this preference to define any Apps which if detected as being in the foreground will cause the update prompt to skip. It is recommended that you configure this preference and add any video conferencing or presentation software used across your estate. This will ensure that users don't get prompted to update whilst on a conference call or when presenting.
+**Preference Dictionary:** Scheduled Update Options & Forced Update Options
+
+**Description:** Use this preference to define any Apps which if detected as being in the foreground will cause the update prompt to skip. It is recommended that you configure this preference and add any video conferencing or presentation software used across your estate. This will ensure that users don't get prompted to update whilst on a conference call or when presenting.
 
 To define an App, you must first get the bundle identifier of the App. To do so, paste the following command into Terminal on a macOS computer that has the App installed, replacing "zoom.us.app" with the name of the App you want to define:
 
@@ -311,7 +357,9 @@ Press enter, then copy the resulting bundle identifier to your clipboard and pas
 
 ## Do Not Disturb Camera Usage
 
-Use this preference to ensure that if the camera is detected as being actively in use, the update will be skipped. We recommend setting this as True to ensure that users are not interrupted whilst on conference calls.
+**Preference Dictionary:** Scheduled Update Options & Forced Update Options
+
+**Description:** Use this preference to ensure that if the camera is detected as being actively in use, the update will be skipped. We recommend setting this as True to ensure that users are not interrupted whilst on conference calls.
 
 ![image](https://user-images.githubusercontent.com/67438911/213273782-9dd7e768-8c11-4af8-8790-4a9c6227f5a0.png)
 
@@ -319,13 +367,17 @@ _Note: Apple Silicon Macs running prior to macOS 13 Ventura will not respect thi
 
 ## Do Not Disturb Screen Sharing
 
-Use this preference to ensure that if screen sharing is detected as being actively in use, the update will be skipped. We recommend setting this as True to ensure that users are not interrupted whilst sharing their screen on conference calls or whilst recording their screen.
+**Preference Dictionary:** Scheduled Update Options & Forced Update Options
+
+**Description:** Use this preference to ensure that if screen sharing is detected as being actively in use, the update will be skipped. We recommend setting this as True to ensure that users are not interrupted whilst sharing their screen on conference calls or whilst recording their screen.
 
 ![image](https://user-images.githubusercontent.com/67438911/213284048-de258e3e-d1d8-4ad7-adec-229aea00c886.png)
 
 ## Perform Logout Updates
 
-Use this preference to determine whether updates that require a Log Out will be ignored. By default this is set as true, meaning users will be prompted to Log Out if an update requires it. If you prefer to ignore Log Out updates and only run updates which require the App to temporarily quit, select false (not recommended).
+**Preference Dictionary:** Scheduled Update Options & Forced Update Options
+
+**Description:** Use this preference to determine whether updates that require a Log Out will be ignored. By default this is set as true, meaning users will be prompted to Log Out if an update requires it. If you prefer to ignore Log Out updates and only run updates which require the App to temporarily quit, select false (not recommended).
 
 ![image](https://user-images.githubusercontent.com/67438911/213284529-15a6a491-4765-4383-8479-9ae867ee8323.png)
 
@@ -333,7 +385,9 @@ Note: To see which Apps require a Log Out to update, refer to the **Logout Requi
 
 ## Quit Update Progress Position
 
-The update progress prompt is the small prompt that contains an update progress bar and information around the update whilst the update is running.
+**Preference Dictionary:** Scheduled Update Options & Forced Update Options
+
+**Description:** The update progress prompt is the small prompt that contains an update progress bar and information around the update whilst the update is running.
 
 ![UpdateProgress](https://user-images.githubusercontent.com/67438911/213308072-70688b4a-2341-41f9-8d2e-fb69482d9ff9.gif)
 
@@ -343,7 +397,9 @@ The default position of this prompt is the top right corner of the screen. This 
 
 ## Update Progress Prompt Behaviour
 
-This dropdown determines whether to display an update progress prompt during updates, and if so, determines whether the update progress prompt takes focus over other Apps whilst updates are running. 
+**Preference Dictionary:** Scheduled Update Options & Forced Update Options
+
+**Description:** This dropdown determines whether to display an update progress prompt during updates, and if so, determines whether the update progress prompt takes focus over other Apps whilst updates are running. 
 
 The default value is **Prompt without focus**. This option shows an update progress prompt during updates, but ensures that other Apps can pull focus over the prompt. With this option selected, the only time the prompt pulls focus is if a user attempts to open an App that is being updated. 
 
@@ -355,7 +411,9 @@ The default value is **Prompt without focus**. This option shows an update progr
 
 ## Update Progress Prompt Overlay Icon
 
-Use this preference to add an overlay icon to the update progress prompts. When updates are running, the main icon displayed is the icon for the App currently being updated. The overlay icon will be displayed on the bottom right corner of the App icon.
+**Preference Dictionary:** Scheduled Update Options & Forced Update Options
+
+**Description:** Use this preference to add an overlay icon to the update progress prompts. When updates are running, the main icon displayed is the icon for the App currently being updated. The overlay icon will be displayed on the bottom right corner of the App icon.
 
 You can specify either a path to a valid .png, .jpg or .icns file, or use the selfService variable for the Jamf Self Service icon.
 
@@ -365,7 +423,9 @@ You can specify either a path to a valid .png, .jpg or .icns file, or use the se
 
 ## Display Complete Message
 
-Use this preference to determine whether a prompt should be displayed to the user once all updates have installed. The complete message prompt is the same size as the update progress prompt and inherits the same screen position.
+**Preference Dictionary:** Scheduled Update Options & Forced Update Options
+
+**Description:** Use this preference to determine whether a prompt should be displayed to the user once all updates have installed. The complete message prompt is the same size as the update progress prompt and inherits the same screen position.
 
 The prompt asks the user if they want to relaunch the Apps that were updated. If the user selects nothing after 20 seconds, the prompt will disappear and Apps will not relaunch.
 
