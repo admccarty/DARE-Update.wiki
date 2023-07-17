@@ -18,7 +18,7 @@ Note: Throughout the JSON schema profile preferences, some preferences are confi
 
 **Preference Dictionary:** General Options
 
-**Description:** By default, DARE Update attempts to install updates silently for Apps that are not in use once every hour. To disable these background update attempts, uncheck this option (not recommended). If you wish to disable all updates, this is the first of two settings that need to be unchecked.
+**Description:** By default, DARE Update attempts to install updates silently for Apps that are not in use once every hour. To disable these background update attempts, uncheck this option (not recommended). If you wish to disable all updates, this is the first of two settings that need to be unchecked, the second being the **Allow Recurring Update Prompts** option.
 
 <img width="602" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/837c13ee-e60d-4c3b-a72e-196dd710a4e7">
 
@@ -26,7 +26,7 @@ Note: Throughout the JSON schema profile preferences, some preferences are confi
 
 **Preference Dictionary:** General Options
 
-**Description:** By default, DARE Update prompts users to quit Apps that need to update on a regular recurring interval which can be configured in the Scheduled Update Options. If you wish to disable the recurring scheduled update prompts and only attempt to install updates silently when Apps are not in use, uncheck this option. If you wish to disable all updates, this is the second of two settings that need to be unchecked.
+**Description:** By default, DARE Update prompts users to quit Apps that need to update on a regular recurring interval which can be configured in the Scheduled Update Options. If you wish to disable the recurring scheduled update prompts and only attempt to install updates silently when Apps are not in use, uncheck this option and check the **Allow Hourly Update Attempts** option only. If you wish to disable all updates, this is the second of two settings that need to be unchecked along with the **Allow Hourly Update Attempts** option.
 
 <img width="594" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/f0cedad7-c824-4254-94e1-556703d3c667">
 
