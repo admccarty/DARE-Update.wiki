@@ -38,7 +38,7 @@ Note: Throughout the JSON schema profile preferences, some preferences are confi
 
 <img width="590" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/1a40b2bf-9b01-40b2-b438-1c1a1d9cabab">
 
-## General Options - Allowed Installs
+## Allowed Installs
 
 **Preference Dictionary:** General Options
 
@@ -48,7 +48,7 @@ In the below example, only Zoom, Google Chrome and Microsoft Excel are allowed i
 
 <img width="350" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/5ce30aab-5f61-4af5-b9c1-c46ab6e4f8ec">
 
-## General Options - Excluded Installs
+## Excluded Installs
 
 **Preference Dictionary:** General Options
 
@@ -58,7 +58,7 @@ In the below example, all Apps in the catalog can be installed by DARE Update wi
 
 <img width="340" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/31ee7ad3-6177-4f15-8d56-2501cefe7be9">
 
-## General Options - Allowed Updates
+## Allowed Updates
 
 **Preference Dictionary:** General Options
 
@@ -68,7 +68,7 @@ In the below example, DARE Update will only update Zoom, Google Chrome and Micro
 
 <img width="351" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/65e69443-7dda-430d-a667-a4f5868bc343">
 
-## General Options - Excluded Updates
+## Excluded Updates
 
 **Preference Dictionary:** General Options
 
