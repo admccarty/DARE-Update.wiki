@@ -2,7 +2,7 @@ In this section we'll cover every preference available in the JSON schema config
 
 Before proceeding, ensure you have uploaded the JSON schema to your Jamf Pro environment using the steps outlined in the [deployment wiki](https://github.com/dare-tech/dareupdate-public/wiki/Configuration-Profiles#dare-update-agent-preferences).
 
-The JSON schema has three main dictionaries of preferences; the General Options, the [Scheduled Update](https://github.com/dare-tech/dareupdate-public/wiki/Scheduled-Updates) options and the [Forced Update](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates) options.
+The JSON schema profile is comprised of three main preference dictionaries; the General Options, the [Scheduled Update](https://github.com/dare-tech/dareupdate-public/wiki/Scheduled-Updates) options and the [Forced Update](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates) options.
 
 <img width="307" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/a05efd89-beef-464a-80ab-a2e3b41e552f"><br>
 
