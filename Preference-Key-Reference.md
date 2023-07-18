@@ -2,13 +2,19 @@
 
 The below plist key reference is to be used for guidance when configuring custom DARE Update preferences when your MDM does not support JSON schema configuration profiles. If you are using Jamf Pro, use the [JSON Schema guide](https://github.com/dare-tech/dareupdate-public/wiki/Configuring-JSON-Schema) instead.
 
-The plist structure consists of two main preference dictionaries; the [Scheduled Updates](https://github.com/dare-tech/dareupdate-public/wiki/Scheduled-Updates) preferences and the [Forced Updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates) preferences.
+The plist structure consists of three main preference dictionaries; the General Options, the [Scheduled Update](https://github.com/dare-tech/dareupdate-public/wiki/Scheduled-Updates) options and the [Forced Update](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates) options.
 
 All preferences reside under the `com.dare.update.preferences` preference domain.
 
 We recommend referring to the included [template plist](https://github.com/dare-tech/dareupdate-public/blob/main/Configuration%20Profiles/PLIST%20Template/DARE%20Update%20Preferences%20Template.plist) to get a full understanding of the structure required when configuring the preferences, then use this guide to gain an understanding of the functionality each preference offers.
 
-## Scheduled Updates
+## General Options
+
+* **Dictionary**: ScheduledUpdates
+
+* **Description**: This is the key label for the Scheduled Updates preference dictionary. The below keys are available to configure within this dictionary.
+
+## Scheduled Update Options
 
 * **Dictionary**: ScheduledUpdates
 
@@ -141,7 +147,7 @@ _Note: When customising prompt sizes with vertical list mode set as the App List
 | updateProgressPrompt | Determines whether the update progress prompt is enabled, and if so, whether it is always on top during quit updates.<br><br>**Available Values:**<br><br>**noFocusPrompt** shows an update progress prompt, but ensures that other Apps can pull focus over the prompt.<br><br>**focusPrompt** ensures that the progress prompt pulls focus over any other running Application (not recommended)<br><br>**noPrompt** ensures no progress prompt is displayed unless the user attempts to launch an App that is being updated | \<key\> updateProgressPrompt\</key\><br>\<string\>noFocusPrompt\</string\> |
 | displayCompletePrompt | Determines whether a prompt is displayed to the user to inform them that the updates are complete. The prompt will inherit the same window position as the update progress prompt. The default value is true | \<key\>displayCompletePrompt\</key\><br>\<true/\> |
 
-## Forced Updates
+## Forced Update Options
 
 * **Dictionary**: ForcedUpdates
 
