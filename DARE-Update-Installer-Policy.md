@@ -5,7 +5,7 @@ This policy is responsible for deploying the DARE Update installer via Jamf Pro 
 1. In Jamf Pro, navigate to **Computers > Policies** and click **New**
 
 2. In the **General** payload, set the Display Name as **DARE Update - Deploy Installer**, the Category as **DARE Update**, the Trigger as **Recurring Check-in** and the Execution Frequency as **Once per computer**<br><br>
-![image](https://user-images.githubusercontent.com/67438911/212405256-963b7b7c-5156-4b46-8548-168c1545959b.png)<br><br>_Note: Alternatively, If you wish to ensure that DARE Update is installed on all computers in your estate on an ongoing basis, meaning that if a user was to remove DARE Update it would be redeployed at next check-in, set the frequency to ongoing in this step, then in step 7 ensure the scope target is set as the **DARE Update - Not Installed** Smart Computer Group you created in the previous steps_
+![image](https://user-images.githubusercontent.com/67438911/212405256-963b7b7c-5156-4b46-8548-168c1545959b.png)<br><br>_Note: Alternatively, If you wish to ensure that DARE Update is installed on all computers in your estate on an ongoing basis, meaning that if a user was to remove DARE Update it would be redeployed at next check-in, set the frequency to ongoing in this step, then in step 9 ensure the scope target is set as the **DARE Update - Not Installed** Smart Computer Group you created in the previous steps_
 
 3. Navigate to the **Scripts** payload and click **Configure**. Locate and add the **DARE Update - Deployment and Config** script you added to Jamf Pro in the previous steps<br><br><img width="857" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/40059036-3c9d-4c3f-95f3-98bcd572ac14">
 
