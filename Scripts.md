@@ -1,16 +1,17 @@
 ## Scripts
 
-There are two shell scripts included in the Github resources which need to be added to your MDM:
+There are three shell scripts included in the Github resources which need to be added to your MDM:
 
 * **DARE Update - Deployment and Config**<br>
-By default, this script deploys the latest version of DARE Update. If you wish to install a specified version of DARE Update instead of the latest, simply set the parameter 7 value as 0, and deploy the PKG installer for your desired version. All historical DARE Update v6.0+ versions can be downloaded through the [releases page](https://github.com/dare-tech/dareupdate-public/releases)<br><br>
-This script also allows you to write your DARE Update Access and Secret Keys locally incase the license configuration profile fails to install.
+By default, this script deploys the latest version of DARE Update. This script also allows you to write your DARE Update Access and Secret Keys locally incase the license configuration profile fails to install.
 Additionally, you can change the DARE Update run frequency from the default value of 15 minutes if required.
-<br><br>
-_Note: If you are not using an MDM that supports deploying shell scripts, you can use the .PKG version included in the repository resources under the **Scripts > Launch Daemon Installer (For non-Jamf Pro customers)** directory._
+<br><br>_Note: If you are not using an MDM that supports deploying shell scripts, you can use the .PKG version included in the repository resources under the **Scripts > Launch Daemon Installer (For non-Jamf Pro customers)** directory._
 
 * **DARE Update - Install or Update**<br>
 This script is to be added to a Jamf Pro policy. The purpose of the script is to mark Apps for installs or urgent forced updates. The script is also used to create the on-demand **Application Updates** policy in Self Service.
+
+* **DARE Update - Collect Local Logs**<br>
+If you are a Jamf Pro customer, you can utilise this script to collect the DARE Update logs and upload them to inventory records of computers that have errors.
 
 ## Adding the Scripts to Jamf Pro
 
@@ -34,9 +35,13 @@ This script is to be added to a Jamf Pro policy. The purpose of the script is to
 
 6. Repeat steps 1-5 for the **DARE Update - Install or Update.sh** script, labelling the script Display name **DARE Update - Install or Update**, then set the following Parameter Labels:<br><br>`Parameter 4 - Application Name (Use the Installation Format from the DARE Update App Catalog - E.g. Google Chrome)`<br><br>`Parameter 5 - Action (Options are "install" to have DARE Update install the App silently, "install-showProgress" to install with a progress prompt, "update" to mark an App for a forced update, or "selfService" when creating the Self Service Application Updates policy.)`<br><br>`Parameter 6 - Grace Period in Minutes (Only applicable if specifying "update" as the action. This is the amount of time the user has to save and quit the App before it quits automatically. Leave blank for 15 minutes)`<br><br>`Parameter 7 - Deferrals Allowed (Only applicable if specifying "update" as the action. This is the amount of times a user can defer an update prompt before being forced to update. Leave blank for no deferrals and just a grace period timer)`<br><br>`Parameter 8 - Minimum Deferral Window (Only applicable if specifying "update" as the action. This is the minimum time in minutes DARE Update will prompt users to update again after they defer. Leave blank for the the default value of 60 minutes)`<br><br><img width="1223" alt="ss4" src="https://user-images.githubusercontent.com/67438911/220466514-536689ae-bc20-43bc-84f7-ba57eed82291.png">
 
+
+7. If you are a Jamf Pro customer, repeat steps 1-5 for the **DARE Update - Collect Local Logs.sh** script, labelling the script Display name **DARE Update - Collect Local Logs**, then set the following Parameter Labels:<br><br>`Parameter 4 - Jamf Pro URL`<br><br>`Parameter 5 - API Username`<br><br>`Parameter 6 - API Password`<br><br><img width="858" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/b42ad40e-d916-4812-af1d-608322fe9932">
+
+
 ***
 
-**Next Step: [Upload the Installer](https://github.com/dare-tech/dareupdate-public/wiki/DARE-Update-Installer)**
+**Next step: [Create Smart Computer Groups](https://github.com/dare-tech/dareupdate-public/wiki/Installation-Status-Smart-Group)**
 
 
 
