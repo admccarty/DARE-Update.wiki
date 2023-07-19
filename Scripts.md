@@ -3,9 +3,9 @@
 There are three shell scripts included in the Github resources which need to be added to your MDM:
 
 * **DARE Update - Deployment and Config**<br>
-By default, this script deploys the latest version of DARE Update. This script also allows you to write your DARE Update Access and Secret Keys locally incase the license configuration profile fails to install.
-Additionally, you can change the DARE Update run frequency from the default value of 15 minutes if required.
-<br><br>_Note: If you are not using an MDM that supports deploying shell scripts, you can use the .PKG version included in the repository resources under the **Scripts > Launch Daemon Installer (For non-Jamf Pro customers)** directory._
+This script deploys the latest version of DARE Update and allows you to write your DARE Update Access and Secret Keys locally incase the license configuration profile fails to install.
+Additionally, you can change the DARE Update run daemon frequency from the default value of 15 minutes if required.
+<br><br>_Note: If you are not using an MDM that supports deploying shell scripts, you can use the .PKG version included in the repository resources under the **Scripts > Latest Version PKG Installer (For non-Jamf Pro customers)** directory._
 
 * **DARE Update - Install or Update**<br>
 This script is to be added to a Jamf Pro policy. The purpose of the script is to mark Apps for installs or urgent forced updates. The script is also used to create the on-demand **Application Updates** policy in Self Service.
